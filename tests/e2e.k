@@ -10,5 +10,8 @@ fn main() {
     let bad = source_tokens::classify_tokens("1abc");
     assert(!bad.ok && bad.rc == 2);
     assert(source_tokens::tokens_diagnostic(bad.rc) == "unrecognized_token_lexeme");
+    assert(source_tokens::tokens_diagnostic(99) == "unknown_error");
+    let e1 = source_tokens::classify_tokens("");
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
