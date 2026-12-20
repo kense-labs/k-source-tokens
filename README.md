@@ -1,6 +1,6 @@
 # k-source-tokens
 
-K0909 · 语义标记生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0909 · 语义标记生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 语义标记分类器，区分关键字（fn/let/var/struct/return）、标识符、整数字面量与行注释，拒绝空词元或非法首字符。
 
@@ -11,7 +11,7 @@ K0909 · 语义标记生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_tokens;`：
 
 ```sh
-k add kense-labs/k-source-tokens --version "^0.1.0"
+k add kense-labs/k-source-tokens --version "^0.1.1"
 k lock
 k audit
 ```
