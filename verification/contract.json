@@ -2,7 +2,7 @@
   "scope": "语义标记分类器，区分关键字（fn/let/var/struct/return）、标识符、整数字面量与行注释，拒绝空词元或非法首字符。",
   "domain": "覆盖关键字/标识符/数字/注释/非法词元共 24 组语义分类校验。",
   "mutant": [
-    "    if core::is_keyword(tok) { return TokenClass { ok: true, rc: 0, kind: 1 }; }",
-    "    if false && core::is_keyword(tok) { return TokenClass { ok: true, rc: 0, kind: 1 }; }"
+    "    if source_tokens_core::is_keyword(tok) { return TokenClass { ok: true, rc: 0, kind: 1 }; }",
+    "    if false && source_tokens_core::is_keyword(tok) { return TokenClass { ok: true, rc: 0, kind: 1 }; }"
   ]
 }

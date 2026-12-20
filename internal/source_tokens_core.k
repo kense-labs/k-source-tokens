@@ -1,4 +1,4 @@
-namespace core;
+namespace source_tokens_core;
 
 import std;
 
