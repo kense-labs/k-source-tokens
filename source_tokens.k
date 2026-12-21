@@ -10,14 +10,14 @@ struct TokenClass {
     kind: i64  = 0,
 }
 
-fn tokens_diagnostic(rc: i64) -> const u8[:] {
+inline fn tokens_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_token"; }
     if rc == 2 { return "unrecognized_token_lexeme"; }
     return "unknown_error";
 }
 
-fn classify_tokens(tok: const u8[:]) -> TokenClass {
+inline fn classify_tokens(tok: const u8[:]) -> TokenClass {
     if tok.len == 0 {
         return TokenClass { ok: false, rc: 1, kind: 0 };
     }
